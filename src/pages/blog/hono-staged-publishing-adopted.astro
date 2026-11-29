@@ -129,6 +129,10 @@ import Layout from '../../layouts/Layout.astro';
           </p>
 
           <p>
+            <strong>Update, November 29, 2026:</strong> cross-spawn is off that list. We filed <a href="https://github.com/moxystudio/node-cross-spawn/issues/181" target="_blank" rel="noopener">node-cross-spawn#181</a> on June&nbsp;20. On November&nbsp;29 André Cruz closed it: releases are now staged and only go live after a maintainer approves them with 2FA. The registry backs that up. 7.1.1, 7.1.2, 6.0.8&ndash;6.0.10 and 8.0.0 all carry an <code>approver</code> on <code>_npmUser</code>. That&rsquo;s 342&nbsp;million weekly downloads behind a human. One correction on our side: cross-spawn stages from a local <code>npm run release</code>, not from CI, so our workflow scan missed it at first. Commit now reads the approver field straight from the registry.
+          </p>
+
+          <p>
             That&rsquo;s the next batch. Filing useful issues against them is slow work&mdash;1 per repo per week, only when the implementation steps are concrete and verifiable, only against active maintainers&mdash;but Hono moved in 33 hours, and nanoid moved in less than that. The pattern works when the work is done right.
           </p>
 
