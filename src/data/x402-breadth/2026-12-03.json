@@ -1,0 +1,2034 @@
+{
+ "generated_at": "2026-12-03T09:47:13.945Z",
+ "source": "https://www.x402scan.com/api/trpc (public.stats.overall, public.stats.bucketed, public.buyers.all.list, public.sellers.all.list, public.transfers.list)",
+ "latest_block": "2026-12-03T09:05:51.000Z",
+ "procedures_seen": [
+  "public.sellers.bazaar.featured",
+  "public.stats.overall",
+  "public.stats.bucketed"
+ ],
+ "overall": {
+  "d1": {
+   "total_transactions": 349818,
+   "total_amount": 105020066551,
+   "unique_buyers": 4259,
+   "unique_sellers": 2811,
+   "latest_block_timestamp": "2026-12-03T09:05:51.000Z"
+  },
+  "d7": {
+   "total_transactions": 2101413,
+   "total_amount": 588549051721,
+   "unique_buyers": 14156,
+   "unique_sellers": 5208,
+   "latest_block_timestamp": "2026-12-03T09:05:51.000Z"
+  },
+  "d30": {
+   "total_transactions": 8295591,
+   "total_amount": 2228048513544,
+   "unique_buyers": 41366,
+   "unique_sellers": 14014,
+   "latest_block_timestamp": "2026-12-03T08:45:43.000Z"
+  }
+ },
+ "settled": {
+  "read_at": "2026-12-03T09:30:27.686Z",
+  "payments_7d": {
+   "usd": 9354.9,
+   "payments": 277937,
+   "sellers_paid": 737,
+   "days": {
+    "from": "2026-11-26",
+    "to": "2026-12-02"
+   },
+   "rule": "USDC payments into indexed sellers' wallets on Base whose amount equals a price the seller quotes (payments at a price the seller does not quote are not counted; rows recorded before the 0.9.87 deploy on 2026-10-14 hold only daily totals, and for them a day's payments count when they average $1 or less), leaving out self-payments, wallets that paid more than 20 sellers in the window (crawlers and monitors), and wallets the seller itself sent USDC to in the window or the 7 days before it (a seller paying itself through wallets it funds; counted since 0.9.107)"
+  },
+  "scout": "0xa1d1c0cf717402ff3651aa4873ccf96410b01978",
+  "scout_wide": {
+   "sellers": 2711,
+   "tx": 3318,
+   "usd": 85.312307
+  },
+  "scout_rank": 2
+ },
+ "control": {
+  "bucket_sum_7d_usd": 588545.233709,
+  "overall_7d_usd": 588549.051721,
+  "ratio": 0.9999935128397729
+ },
+ "buckets_7d": [
+  {
+   "start": "2026-11-26T08:30:00.000Z",
+   "usd": 24700.181815,
+   "tx": 41609,
+   "buyers": 783,
+   "sellers": 327,
+   "usd_per_tx": 0.5936259418635391
+  },
+  {
+   "start": "2026-11-26T12:00:00.000Z",
+   "usd": 1816.411318,
+   "tx": 50847,
+   "buyers": 994,
+   "sellers": 345,
+   "usd_per_tx": 0.035723077428363524
+  },
+  {
+   "start": "2026-11-26T15:30:00.000Z",
+   "usd": 2616.266717,
+   "tx": 49366,
+   "buyers": 913,
+   "sellers": 260,
+   "usd_per_tx": 0.052997340619049545
+  },
+  {
+   "start": "2026-11-26T19:00:00.000Z",
+   "usd": 20253.014944,
+   "tx": 47711,
+   "buyers": 1523,
+   "sellers": 273,
+   "usd_per_tx": 0.4244936166502483
+  },
+  {
+   "start": "2026-11-26T22:30:00.000Z",
+   "usd": 1324.181955,
+   "tx": 47045,
+   "buyers": 1502,
+   "sellers": 518,
+   "usd_per_tx": 0.0281471347645871
+  },
+  {
+   "start": "2026-11-27T02:00:00.000Z",
+   "usd": 2064.223376,
+   "tx": 50526,
+   "buyers": 1814,
+   "sellers": 385,
+   "usd_per_tx": 0.04085467632506036
+  },
+  {
+   "start": "2026-11-27T05:30:00.000Z",
+   "usd": 1599.492603,
+   "tx": 53267,
+   "buyers": 2009,
+   "sellers": 818,
+   "usd_per_tx": 0.030027833424071188
+  },
+  {
+   "start": "2026-11-27T09:00:00.000Z",
+   "usd": 103715.095901,
+   "tx": 55724,
+   "buyers": 1832,
+   "sellers": 361,
+   "usd_per_tx": 1.8612284814622064
+  },
+  {
+   "start": "2026-11-27T12:30:00.000Z",
+   "usd": 2969.498626,
+   "tx": 51847,
+   "buyers": 1988,
+   "sellers": 341,
+   "usd_per_tx": 0.05727426130730804
+  },
+  {
+   "start": "2026-11-27T16:00:00.000Z",
+   "usd": 14817.928831,
+   "tx": 38123,
+   "buyers": 1871,
+   "sellers": 248,
+   "usd_per_tx": 0.38868737588857116
+  },
+  {
+   "start": "2026-11-27T19:30:00.000Z",
+   "usd": 1252.692259,
+   "tx": 27601,
+   "buyers": 1408,
+   "sellers": 237,
+   "usd_per_tx": 0.045385756276946486
+  },
+  {
+   "start": "2026-11-27T23:00:00.000Z",
+   "usd": 1359.040559,
+   "tx": 33272,
+   "buyers": 1590,
+   "sellers": 475,
+   "usd_per_tx": 0.04084637409834095
+  },
+  {
+   "start": "2026-11-28T02:30:00.000Z",
+   "usd": 6045.88992,
+   "tx": 46920,
+   "buyers": 1642,
+   "sellers": 309,
+   "usd_per_tx": 0.12885528388746803
+  },
+  {
+   "start": "2026-11-28T06:00:00.000Z",
+   "usd": 5401.757075,
+   "tx": 53727,
+   "buyers": 1926,
+   "sellers": 645,
+   "usd_per_tx": 0.1005408281683325
+  },
+  {
+   "start": "2026-11-28T09:30:00.000Z",
+   "usd": 13856.04578,
+   "tx": 55919,
+   "buyers": 1482,
+   "sellers": 385,
+   "usd_per_tx": 0.24778779627675745
+  },
+  {
+   "start": "2026-11-28T13:00:00.000Z",
+   "usd": 1288.267032,
+   "tx": 45646,
+   "buyers": 1734,
+   "sellers": 336,
+   "usd_per_tx": 0.02822299943039916
+  },
+  {
+   "start": "2026-11-28T16:30:00.000Z",
+   "usd": 1329.774921,
+   "tx": 38101,
+   "buyers": 1468,
+   "sellers": 201,
+   "usd_per_tx": 0.034901312852681034
+  },
+  {
+   "start": "2026-11-28T20:00:00.000Z",
+   "usd": 1526.664698,
+   "tx": 31866,
+   "buyers": 1512,
+   "sellers": 302,
+   "usd_per_tx": 0.04790889029059185
+  },
+  {
+   "start": "2026-11-28T23:30:00.000Z",
+   "usd": 2718.514522,
+   "tx": 29346,
+   "buyers": 1441,
+   "sellers": 529,
+   "usd_per_tx": 0.09263662925100524
+  },
+  {
+   "start": "2026-11-29T03:00:00.000Z",
+   "usd": 20742.181906,
+   "tx": 34510,
+   "buyers": 1652,
+   "sellers": 425,
+   "usd_per_tx": 0.6010484470008693
+  },
+  {
+   "start": "2026-11-29T06:30:00.000Z",
+   "usd": 5491.477519,
+   "tx": 46333,
+   "buyers": 1926,
+   "sellers": 413,
+   "usd_per_tx": 0.11852195020827488
+  },
+  {
+   "start": "2026-11-29T10:00:00.000Z",
+   "usd": 1990.540597,
+   "tx": 48201,
+   "buyers": 1674,
+   "sellers": 456,
+   "usd_per_tx": 0.04129666598203357
+  },
+  {
+   "start": "2026-11-29T13:30:00.000Z",
+   "usd": 1348.060136,
+   "tx": 42532,
+   "buyers": 1518,
+   "sellers": 208,
+   "usd_per_tx": 0.031695197404307346
+  },
+  {
+   "start": "2026-11-29T17:00:00.000Z",
+   "usd": 3447.435888,
+   "tx": 44813,
+   "buyers": 1524,
+   "sellers": 275,
+   "usd_per_tx": 0.07692937067368844
+  },
+  {
+   "start": "2026-11-29T20:30:00.000Z",
+   "usd": 29890.408544,
+   "tx": 35370,
+   "buyers": 1405,
+   "sellers": 246,
+   "usd_per_tx": 0.8450779910658751
+  },
+  {
+   "start": "2026-11-30T00:00:00.000Z",
+   "usd": 1657.52957,
+   "tx": 35967,
+   "buyers": 1525,
+   "sellers": 711,
+   "usd_per_tx": 0.046084732393583
+  },
+  {
+   "start": "2026-11-30T03:30:00.000Z",
+   "usd": 25677.932648,
+   "tx": 41005,
+   "buyers": 1774,
+   "sellers": 566,
+   "usd_per_tx": 0.6262146725521278
+  },
+  {
+   "start": "2026-11-30T07:00:00.000Z",
+   "usd": 8041.891252,
+   "tx": 42210,
+   "buyers": 1785,
+   "sellers": 687,
+   "usd_per_tx": 0.19052099625681118
+  },
+  {
+   "start": "2026-11-30T10:30:00.000Z",
+   "usd": 39879.203646,
+   "tx": 43957,
+   "buyers": 1667,
+   "sellers": 345,
+   "usd_per_tx": 0.9072321506472235
+  },
+  {
+   "start": "2026-11-30T14:00:00.000Z",
+   "usd": 6112.660395,
+   "tx": 44128,
+   "buyers": 1519,
+   "sellers": 411,
+   "usd_per_tx": 0.13852112932831762
+  },
+  {
+   "start": "2026-11-30T17:30:00.000Z",
+   "usd": 1859.614314,
+   "tx": 36514,
+   "buyers": 1457,
+   "sellers": 243,
+   "usd_per_tx": 0.05092880303445254
+  },
+  {
+   "start": "2026-11-30T21:00:00.000Z",
+   "usd": 1295.150922,
+   "tx": 39551,
+   "buyers": 1596,
+   "sellers": 323,
+   "usd_per_tx": 0.03274635083815833
+  },
+  {
+   "start": "2026-12-01T00:30:00.000Z",
+   "usd": 1403.391799,
+   "tx": 31141,
+   "buyers": 1412,
+   "sellers": 520,
+   "usd_per_tx": 0.04506572682315918
+  },
+  {
+   "start": "2026-12-01T04:00:00.000Z",
+   "usd": 30493.315902,
+   "tx": 31023,
+   "buyers": 2030,
+   "sellers": 786,
+   "usd_per_tx": 0.9829260839377236
+  },
+  {
+   "start": "2026-12-01T07:30:00.000Z",
+   "usd": 24821.82388,
+   "tx": 35374,
+   "buyers": 2031,
+   "sellers": 597,
+   "usd_per_tx": 0.7016968360943066
+  },
+  {
+   "start": "2026-12-01T11:00:00.000Z",
+   "usd": 2760.614365,
+   "tx": 28163,
+   "buyers": 1378,
+   "sellers": 343,
+   "usd_per_tx": 0.09802273781202286
+  },
+  {
+   "start": "2026-12-01T14:30:00.000Z",
+   "usd": 2445.677202,
+   "tx": 41736,
+   "buyers": 1721,
+   "sellers": 370,
+   "usd_per_tx": 0.058598744537090276
+  },
+  {
+   "start": "2026-12-01T18:00:00.000Z",
+   "usd": 1347.420081,
+   "tx": 37126,
+   "buyers": 1706,
+   "sellers": 298,
+   "usd_per_tx": 0.03629316600226257
+  },
+  {
+   "start": "2026-12-01T21:30:00.000Z",
+   "usd": 1387.51032,
+   "tx": 42202,
+   "buyers": 1616,
+   "sellers": 357,
+   "usd_per_tx": 0.032877833278043694
+  },
+  {
+   "start": "2026-12-02T01:00:00.000Z",
+   "usd": 25282.209909,
+   "tx": 47714,
+   "buyers": 1717,
+   "sellers": 494,
+   "usd_per_tx": 0.5298698476128599
+  },
+  {
+   "start": "2026-12-02T04:30:00.000Z",
+   "usd": 28874.575421,
+   "tx": 52835,
+   "buyers": 2061,
+   "sellers": 532,
+   "usd_per_tx": 0.546504692363017
+  },
+  {
+   "start": "2026-12-02T08:00:00.000Z",
+   "usd": 32471.039687,
+   "tx": 57192,
+   "buyers": 2128,
+   "sellers": 550,
+   "usd_per_tx": 0.5677549252867534
+  },
+  {
+   "start": "2026-12-02T11:30:00.000Z",
+   "usd": 2937.205924,
+   "tx": 58640,
+   "buyers": 1720,
+   "sellers": 688,
+   "usd_per_tx": 0.05008877769440655
+  },
+  {
+   "start": "2026-12-02T15:00:00.000Z",
+   "usd": 1836.787914,
+   "tx": 50320,
+   "buyers": 2117,
+   "sellers": 621,
+   "usd_per_tx": 0.036502144554848966
+  },
+  {
+   "start": "2026-12-02T18:30:00.000Z",
+   "usd": 2540.02801,
+   "tx": 66629,
+   "buyers": 1658,
+   "sellers": 785,
+   "usd_per_tx": 0.03812195905686713
+  },
+  {
+   "start": "2026-12-02T22:00:00.000Z",
+   "usd": 2513.055908,
+   "tx": 53723,
+   "buyers": 1697,
+   "sellers": 896,
+   "usd_per_tx": 0.04677802632019805
+  },
+  {
+   "start": "2026-12-03T01:30:00.000Z",
+   "usd": 16196.091904,
+   "tx": 30720,
+   "buyers": 1662,
+   "sellers": 438,
+   "usd_per_tx": 0.5272165333333334
+  },
+  {
+   "start": "2026-12-03T05:00:00.000Z",
+   "usd": 39982.485379,
+   "tx": 45741,
+   "buyers": 1911,
+   "sellers": 483,
+   "usd_per_tx": 0.8741060619356813
+  },
+  {
+   "start": "2026-12-03T08:30:00.000Z",
+   "usd": 13162.969915,
+   "tx": 7303,
+   "buyers": 1122,
+   "sellers": 183,
+   "usd_per_tx": 1.8024058489661783
+  }
+ ],
+ "buckets_30d": [
+  {
+   "start": "2026-11-03T06:00:00.000Z",
+   "usd": 12507.562382,
+   "tx": 190523,
+   "buyers": 2582,
+   "sellers": 1103,
+   "usd_per_tx": 0.06564856936957743
+  },
+  {
+   "start": "2026-11-03T21:00:00.000Z",
+   "usd": 48267.687315,
+   "tx": 153308,
+   "buyers": 2785,
+   "sellers": 1535,
+   "usd_per_tx": 0.31484128235317144
+  },
+  {
+   "start": "2026-11-04T12:00:00.000Z",
+   "usd": 13600.45401,
+   "tx": 169994,
+   "buyers": 2373,
+   "sellers": 848,
+   "usd_per_tx": 0.08000549437038953
+  },
+  {
+   "start": "2026-11-05T03:00:00.000Z",
+   "usd": 63920.921259,
+   "tx": 99452,
+   "buyers": 3020,
+   "sellers": 1770,
+   "usd_per_tx": 0.6427313805554439
+  },
+  {
+   "start": "2026-11-05T18:00:00.000Z",
+   "usd": 44907.664977,
+   "tx": 117563,
+   "buyers": 2533,
+   "sellers": 1399,
+   "usd_per_tx": 0.3819880827896532
+  },
+  {
+   "start": "2026-11-06T09:00:00.000Z",
+   "usd": 16021.131395,
+   "tx": 151888,
+   "buyers": 2394,
+   "sellers": 837,
+   "usd_per_tx": 0.10547990226350995
+  },
+  {
+   "start": "2026-11-07T00:00:00.000Z",
+   "usd": 17605.672556,
+   "tx": 83503,
+   "buyers": 2857,
+   "sellers": 1643,
+   "usd_per_tx": 0.210838802869358
+  },
+  {
+   "start": "2026-11-07T15:00:00.000Z",
+   "usd": 16124.303595,
+   "tx": 186044,
+   "buyers": 2309,
+   "sellers": 1111,
+   "usd_per_tx": 0.08666930185870009
+  },
+  {
+   "start": "2026-11-08T06:00:00.000Z",
+   "usd": 15269.714702,
+   "tx": 91978,
+   "buyers": 2897,
+   "sellers": 839,
+   "usd_per_tx": 0.1660148590097632
+  },
+  {
+   "start": "2026-11-08T21:00:00.000Z",
+   "usd": 51778.692053,
+   "tx": 63850,
+   "buyers": 2668,
+   "sellers": 1417,
+   "usd_per_tx": 0.8109427103054033
+  },
+  {
+   "start": "2026-11-09T12:00:00.000Z",
+   "usd": 33459.652551,
+   "tx": 175485,
+   "buyers": 2335,
+   "sellers": 1367,
+   "usd_per_tx": 0.19066958743482348
+  },
+  {
+   "start": "2026-11-10T03:00:00.000Z",
+   "usd": 111289.362025,
+   "tx": 76800,
+   "buyers": 3286,
+   "sellers": 1121,
+   "usd_per_tx": 1.4490802347005207
+  },
+  {
+   "start": "2026-11-10T18:00:00.000Z",
+   "usd": 38881.562428,
+   "tx": 75132,
+   "buyers": 3074,
+   "sellers": 1597,
+   "usd_per_tx": 0.5175100147473779
+  },
+  {
+   "start": "2026-11-11T09:00:00.000Z",
+   "usd": 37707.900254,
+   "tx": 75037,
+   "buyers": 2993,
+   "sellers": 1402,
+   "usd_per_tx": 0.5025240915015259
+  },
+  {
+   "start": "2026-11-12T00:00:00.000Z",
+   "usd": 97549.412946,
+   "tx": 56689,
+   "buyers": 3063,
+   "sellers": 959,
+   "usd_per_tx": 1.7207820378909489
+  },
+  {
+   "start": "2026-11-12T15:00:00.000Z",
+   "usd": 37103.701309,
+   "tx": 100138,
+   "buyers": 2128,
+   "sellers": 1060,
+   "usd_per_tx": 0.3705256876410553
+  },
+  {
+   "start": "2026-11-13T06:00:00.000Z",
+   "usd": 42187.563163,
+   "tx": 110554,
+   "buyers": 2564,
+   "sellers": 1335,
+   "usd_per_tx": 0.38160141797673536
+  },
+  {
+   "start": "2026-11-13T21:00:00.000Z",
+   "usd": 23813.399293,
+   "tx": 158229,
+   "buyers": 2123,
+   "sellers": 1028,
+   "usd_per_tx": 0.15049958789476012
+  },
+  {
+   "start": "2026-11-14T12:00:00.000Z",
+   "usd": 7260.290518,
+   "tx": 169584,
+   "buyers": 2216,
+   "sellers": 890,
+   "usd_per_tx": 0.04281235563496556
+  },
+  {
+   "start": "2026-11-15T03:00:00.000Z",
+   "usd": 20332.741431,
+   "tx": 150873,
+   "buyers": 2743,
+   "sellers": 1727,
+   "usd_per_tx": 0.13476726406315245
+  },
+  {
+   "start": "2026-11-15T18:00:00.000Z",
+   "usd": 85092.821159,
+   "tx": 191489,
+   "buyers": 2538,
+   "sellers": 2277,
+   "usd_per_tx": 0.444374460982093
+  },
+  {
+   "start": "2026-11-16T09:00:00.000Z",
+   "usd": 16857.444787,
+   "tx": 562313,
+   "buyers": 2197,
+   "sellers": 1104,
+   "usd_per_tx": 0.029978757003661663
+  },
+  {
+   "start": "2026-11-17T00:00:00.000Z",
+   "usd": 134934.475669,
+   "tx": 152594,
+   "buyers": 3397,
+   "sellers": 1693,
+   "usd_per_tx": 0.8842711749413477
+  },
+  {
+   "start": "2026-11-17T15:00:00.000Z",
+   "usd": 23208.627272,
+   "tx": 143063,
+   "buyers": 2634,
+   "sellers": 1260,
+   "usd_per_tx": 0.16222662234120633
+  },
+  {
+   "start": "2026-11-18T06:00:00.000Z",
+   "usd": 52774.852813,
+   "tx": 163307,
+   "buyers": 3288,
+   "sellers": 932,
+   "usd_per_tx": 0.3231634456147011
+  },
+  {
+   "start": "2026-11-18T21:00:00.000Z",
+   "usd": 105219.710151,
+   "tx": 190735,
+   "buyers": 3325,
+   "sellers": 1581,
+   "usd_per_tx": 0.5516539185309461
+  },
+  {
+   "start": "2026-11-19T12:00:00.000Z",
+   "usd": 21016.679278,
+   "tx": 177535,
+   "buyers": 4912,
+   "sellers": 1386,
+   "usd_per_tx": 0.11838048428760525
+  },
+  {
+   "start": "2026-11-20T03:00:00.000Z",
+   "usd": 104003.639369,
+   "tx": 210988,
+   "buyers": 4063,
+   "sellers": 1002,
+   "usd_per_tx": 0.49293627774565374
+  },
+  {
+   "start": "2026-11-20T18:00:00.000Z",
+   "usd": 21977.820317,
+   "tx": 186549,
+   "buyers": 5149,
+   "sellers": 1678,
+   "usd_per_tx": 0.11781258713260324
+  },
+  {
+   "start": "2026-11-21T09:00:00.000Z",
+   "usd": 13603.769991,
+   "tx": 223069,
+   "buyers": 3789,
+   "sellers": 824,
+   "usd_per_tx": 0.0609845832051966
+  },
+  {
+   "start": "2026-11-22T00:00:00.000Z",
+   "usd": 28477.324767,
+   "tx": 241815,
+   "buyers": 3942,
+   "sellers": 1469,
+   "usd_per_tx": 0.11776492263507225
+  },
+  {
+   "start": "2026-11-22T15:00:00.000Z",
+   "usd": 75754.606075,
+   "tx": 184878,
+   "buyers": 3694,
+   "sellers": 1628,
+   "usd_per_tx": 0.40975457369184004
+  },
+  {
+   "start": "2026-11-23T06:00:00.000Z",
+   "usd": 33015.821136,
+   "tx": 319750,
+   "buyers": 5423,
+   "sellers": 1283,
+   "usd_per_tx": 0.10325510910398748
+  },
+  {
+   "start": "2026-11-23T21:00:00.000Z",
+   "usd": 101418.489817,
+   "tx": 194456,
+   "buyers": 3755,
+   "sellers": 1511,
+   "usd_per_tx": 0.5215498098130168
+  },
+  {
+   "start": "2026-11-24T12:00:00.000Z",
+   "usd": 9939.353886,
+   "tx": 168694,
+   "buyers": 5133,
+   "sellers": 1527,
+   "usd_per_tx": 0.05891942740109311
+  },
+  {
+   "start": "2026-11-25T03:00:00.000Z",
+   "usd": 18375.778845,
+   "tx": 221520,
+   "buyers": 3489,
+   "sellers": 1292,
+   "usd_per_tx": 0.08295313671451789
+  },
+  {
+   "start": "2026-11-25T18:00:00.000Z",
+   "usd": 53776.13198,
+   "tx": 206714,
+   "buyers": 3491,
+   "sellers": 1635,
+   "usd_per_tx": 0.26014750805460685
+  },
+  {
+   "start": "2026-11-26T09:00:00.000Z",
+   "usd": 50236.785915,
+   "tx": 211400,
+   "buyers": 2522,
+   "sellers": 814,
+   "usd_per_tx": 0.2376385331835383
+  },
+  {
+   "start": "2026-11-27T00:00:00.000Z",
+   "usd": 109298.948355,
+   "tx": 224381,
+   "buyers": 3657,
+   "sellers": 1552,
+   "usd_per_tx": 0.48711320635437044
+  },
+  {
+   "start": "2026-11-27T15:00:00.000Z",
+   "usd": 25353.637898,
+   "tx": 160607,
+   "buyers": 3260,
+   "sellers": 863,
+   "usd_per_tx": 0.15786135036455448
+  },
+  {
+   "start": "2026-11-28T06:00:00.000Z",
+   "usd": 22210.969775,
+   "tx": 203641,
+   "buyers": 3162,
+   "sellers": 1209,
+   "usd_per_tx": 0.10906924330071058
+  },
+  {
+   "start": "2026-11-28T21:00:00.000Z",
+   "usd": 31079.729949,
+   "tx": 159488,
+   "buyers": 3202,
+   "sellers": 1234,
+   "usd_per_tx": 0.19487190226850923
+  },
+  {
+   "start": "2026-11-29T12:00:00.000Z",
+   "usd": 37277.6867,
+   "tx": 173843,
+   "buyers": 2545,
+   "sellers": 993,
+   "usd_per_tx": 0.21443306144049515
+  },
+  {
+   "start": "2026-11-30T03:00:00.000Z",
+   "usd": 80302.410525,
+   "tx": 182403,
+   "buyers": 3369,
+   "sellers": 1579,
+   "usd_per_tx": 0.44024720275982304
+  },
+  {
+   "start": "2026-11-30T18:00:00.000Z",
+   "usd": 35010.16932,
+   "tx": 148610,
+   "buyers": 3503,
+   "sellers": 1513,
+   "usd_per_tx": 0.23558420913801226
+  },
+  {
+   "start": "2026-12-01T09:00:00.000Z",
+   "usd": 31873.203635,
+   "tx": 155046,
+   "buyers": 2915,
+   "sellers": 1039,
+   "usd_per_tx": 0.20557256320704825
+  },
+  {
+   "start": "2026-12-02T00:00:00.000Z",
+   "usd": 90025.725951,
+   "tx": 229811,
+   "buyers": 3483,
+   "sellers": 1589,
+   "usd_per_tx": 0.39173810631780026
+  },
+  {
+   "start": "2026-12-02T15:00:00.000Z",
+   "usd": 42394.420136,
+   "tx": 211705,
+   "buyers": 3115,
+   "sellers": 2178,
+   "usd_per_tx": 0.20025233289719185
+  },
+  {
+   "start": "2026-12-03T06:00:00.000Z",
+   "usd": 23945.591547,
+   "tx": 38364,
+   "buyers": 1820,
+   "sellers": 417,
+   "usd_per_tx": 0.6241682709571473
+  }
+ ],
+ "median_bucket_usd_30d": 35010.16932,
+ "lumps": [
+  {
+   "start": "2026-11-17T00:00:00.000Z",
+   "usd": 134934.475669,
+   "tx": 152594,
+   "buyers": 3397,
+   "sellers": 1693,
+   "usd_per_tx": 0.8842711749413477,
+   "x_median": 3.8541509021470794
+  },
+  {
+   "start": "2026-11-10T03:00:00.000Z",
+   "usd": 111289.362025,
+   "tx": 76800,
+   "buyers": 3286,
+   "sellers": 1121,
+   "usd_per_tx": 1.4490802347005207,
+   "x_median": 3.1787724591615882
+  },
+  {
+   "start": "2026-11-27T00:00:00.000Z",
+   "usd": 109298.948355,
+   "tx": 224381,
+   "buyers": 3657,
+   "sellers": 1552,
+   "usd_per_tx": 0.48711320635437044,
+   "x_median": 3.1219200157527256
+  },
+  {
+   "start": "2026-11-18T21:00:00.000Z",
+   "usd": 105219.710151,
+   "tx": 190735,
+   "buyers": 3325,
+   "sellers": 1581,
+   "usd_per_tx": 0.5516539185309461,
+   "x_median": 3.0054042066826545
+  },
+  {
+   "start": "2026-11-20T03:00:00.000Z",
+   "usd": 104003.639369,
+   "tx": 210988,
+   "buyers": 4063,
+   "sellers": 1002,
+   "usd_per_tx": 0.49293627774565374,
+   "x_median": 2.9706694194588374
+  }
+ ],
+ "concentration": {
+  "top1": 0.1529184351530724,
+  "top5": 0.39649241948081737,
+  "top20": 0.505550922154996,
+  "top1_wallet": "0x15eae0792636b3dca7b5002f673b66d27c9d7aff",
+  "top1_sellers": 1
+ },
+ "returning": {
+  "method": {
+   "weeks": 4,
+   "ring_rule": "buyer wallet is among the top 1000 receivers (30d)",
+   "transfer_rule": "single payment >= $100",
+   "cap_rows_per_week": 150000,
+   "wide": {
+    "min_sellers": 20,
+    "wallets": 257,
+    "median_calls_per_seller": 1.375,
+    "median_usd_per_call": 0.008812407407407408
+   }
+  },
+  "sellers": [
+   {
+    "recipient": "0xc7c64f7a5d6bdd0e777fd7c8b07befc0d57fc4ff",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 272545.354,
+    "tx_7d": 1494,
+    "buyers_7d": 69,
+    "rows_by_week": [
+     1480,
+     1902,
+     1660,
+     1722
+    ],
+    "week0_vs_tx7d": 0.9906291834002677,
+    "rows_read": 6764,
+    "excluded_rows": 5305,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 312,
+    "returning_buyers": 5,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0xfa02300b1a598daba1b27b2bf79f9775355dac82",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 90000,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     0,
+     2,
+     1
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 4,
+    "excluded_rows": 4,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "3MZVk97x9SeRxbYpc3jhzRfU2fyA3emYutnqfn9kNfYX",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "solana"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 84750.913,
+    "tx_7d": 33,
+    "buyers_7d": 7,
+    "rows_by_week": [
+     33,
+     24,
+     38,
+     26
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 121,
+    "excluded_rows": 38,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 23,
+    "returning_buyers": 3,
+    "returning_wide": 1
+   },
+   {
+    "recipient": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+    "pools": [
+     "volume",
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 19690.026,
+    "tx_7d": 1066785,
+    "buyers_7d": 1995,
+    "rows_by_week": [
+     150000,
+     150000,
+     150000,
+     150000
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 600000,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "row_cap",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x6d3d6df3f5394d588e4a4ce798fe59820b901ace",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 10000,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 1,
+    "excluded_rows": 1,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x5996b5c566680c0257a9b683807813dea98cf39e",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 8866,
+    "tx_7d": 93,
+    "buyers_7d": 3,
+    "rows_by_week": [
+     93,
+     52,
+     16,
+     32
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 193,
+    "excluded_rows": 147,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 5,
+    "returning_buyers": 3,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x47d3394c7234714e4b9e9b74827c12be847f9dda",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 8598.2,
+    "tx_7d": 3917,
+    "buyers_7d": 26,
+    "rows_by_week": [
+     3917,
+     3836,
+     3682,
+     3890
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 15325,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 29,
+    "returning_buyers": 25,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x1a199cd404b4eea21678fe6713c8bc807f9dacf4",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 8000,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 2,
+    "excluded_rows": 2,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "7xvuVbuyzfoE8jLRAbdqwjNYgqLs9pVNx9FpkXPwVDVP",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "solana"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 7799,
+    "tx_7d": 372,
+    "buyers_7d": 35,
+    "rows_by_week": [
+     372,
+     243,
+     105,
+     78
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 798,
+    "excluded_rows": 28,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 90,
+    "returning_buyers": 19,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x63f103304ed9f0f1b47b90b10b30e47b639c46c9",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 7500,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 1,
+    "excluded_rows": 1,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0xe0f54e20ecd4829a8a80526173531132c1e48873",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 6700,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 1,
+    "excluded_rows": 1,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0xb9956087bdf4fd4d9c1ebc3aa32b06f2496d4d5b",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 6344.536185,
+    "tx_7d": 2,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 2,
+    "excluded_rows": 1,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 1,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0xe2768dfdb47fb0237c6079b967fbbbd10cb16723",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 5000,
+    "tx_7d": 1,
+    "buyers_7d": 1,
+    "rows_by_week": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 1,
+    "excluded_rows": 1,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 4531.81,
+    "tx_7d": 314658,
+    "buyers_7d": 30,
+    "rows_by_week": [
+     150000,
+     150000,
+     150000,
+     14106
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 464106,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "row_cap",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x32bc36ac43ac5545d0eb29960290b85f8f219008",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "payAI"
+    ],
+    "usd_7d": 3772.73,
+    "tx_7d": 165,
+    "buyers_7d": 54,
+    "rows_by_week": [
+     165,
+     166,
+     191,
+     145
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 667,
+    "excluded_rows": 21,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 160,
+    "returning_buyers": 45,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0xbe87e47471660c5775df60896d8cc59c368a1db2",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 3037.8,
+    "tx_7d": 12,
+    "buyers_7d": 7,
+    "rows_by_week": [
+     12,
+     17,
+     17,
+     8
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 54,
+    "excluded_rows": 51,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 3,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x2670b922ef37c7df47158725c0cc407b5382293f",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 2505.987099,
+    "tx_7d": 369,
+    "buyers_7d": 34,
+    "rows_by_week": [
+     368,
+     507,
+     387,
+     308
+    ],
+    "week0_vs_tx7d": 0.997289972899729,
+    "rows_read": 1570,
+    "excluded_rows": 15,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 76,
+    "returning_buyers": 18,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x08c1fa5eb43622ff13becd92600b353b16faad3b",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 2400,
+    "tx_7d": 2,
+    "buyers_7d": 2,
+    "rows_by_week": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 6,
+    "excluded_rows": 4,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 1,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x752f3f8641620b2e1cd586835425ea9b1aafe6a4",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "mrdn"
+    ],
+    "usd_7d": 2153.901651,
+    "tx_7d": 140,
+    "buyers_7d": 5,
+    "rows_by_week": [
+     139,
+     135,
+     144,
+     134
+    ],
+    "week0_vs_tx7d": 0.9928571428571429,
+    "rows_read": 552,
+    "excluded_rows": 552,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x1cec447da1915f018bd74006ff6d695468b68dd4",
+    "pools": [
+     "volume"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "mrdn"
+    ],
+    "usd_7d": 2080.058846,
+    "tx_7d": 134,
+    "buyers_7d": 5,
+    "rows_by_week": [
+     134,
+     125,
+     129,
+     132
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 520,
+    "excluded_rows": 520,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 0,
+    "returning_buyers": 0,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x17cd53c04d707ef0dd615ef56c633f02915a7905",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 279.95,
+    "tx_7d": 5599,
+    "buyers_7d": 5599,
+    "rows_by_week": [
+     5579,
+     5954,
+     5780,
+     5456
+    ],
+    "week0_vs_tx7d": 0.9964279335595642,
+    "rows_read": 22769,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 19338,
+    "returning_buyers": 6,
+    "returning_wide": 5
+   },
+   {
+    "recipient": "0xfe802b35182f49778eec14db3153fcb8b92a47ee",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "fluxa"
+    ],
+    "usd_7d": 185.754,
+    "tx_7d": 185754,
+    "buyers_7d": 695,
+    "rows_by_week": [
+     150000,
+     150000,
+     20000
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 320000,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x8b29dabd6fbb5a09dacbc7978eaed66a8540721d",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 893.561,
+    "tx_7d": 44698,
+    "buyers_7d": 560,
+    "rows_by_week": [
+     0
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 0,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0xcc1984e79726e7a0ae2b9df2ac9e79fb4983930e",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "ultravioletadao"
+    ],
+    "usd_7d": 479.76,
+    "tx_7d": 4802,
+    "buyers_7d": 345,
+    "rows_by_week": [
+     0
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 0,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x0e8370637d78d93f0781a62fa3e0b78a8dcc0fd9",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 1.335,
+    "tx_7d": 445,
+    "buyers_7d": 325,
+    "rows_by_week": [
+     452,
+     445,
+     392,
+     303
+    ],
+    "week0_vs_tx7d": 1.0157303370786517,
+    "rows_read": 1592,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 952,
+    "returning_buyers": 183,
+    "returning_wide": 22
+   },
+   {
+    "recipient": "0x7fd590191d67c804128329ab998aa365b8a2ee9d",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 1.278,
+    "tx_7d": 426,
+    "buyers_7d": 305,
+    "rows_by_week": [
+     431,
+     443,
+     393,
+     316
+    ],
+    "week0_vs_tx7d": 1.011737089201878,
+    "rows_read": 1583,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 904,
+    "returning_buyers": 174,
+    "returning_wide": 24
+   },
+   {
+    "recipient": "0x2e8cde5d05f796b25168f568017a6cfb214bc45b",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.867,
+    "tx_7d": 289,
+    "buyers_7d": 231,
+    "rows_by_week": [
+     293,
+     299,
+     265,
+     218
+    ],
+    "week0_vs_tx7d": 1.013840830449827,
+    "rows_read": 1075,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 733,
+    "returning_buyers": 97,
+    "returning_wide": 24
+   },
+   {
+    "recipient": "0xdbd64967bae55891bd198240c3dfab803689f1ab",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.384,
+    "tx_7d": 192,
+    "buyers_7d": 171,
+    "rows_by_week": [
+     195,
+     197,
+     147,
+     142
+    ],
+    "week0_vs_tx7d": 1.015625,
+    "rows_read": 681,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 532,
+    "returning_buyers": 54,
+    "returning_wide": 20
+   },
+   {
+    "recipient": "0x238d5cd86aa3e5215dc6ccfa5f8607d5748f4711",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.995,
+    "tx_7d": 199,
+    "buyers_7d": 168,
+    "rows_by_week": [
+     199,
+     198,
+     193,
+     137
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 727,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 545,
+    "returning_buyers": 72,
+    "returning_wide": 18
+   },
+   {
+    "recipient": "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 748.061915,
+    "tx_7d": 16496,
+    "buyers_7d": 163,
+    "rows_by_week": [
+     0
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 0,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x5f8b58f44d1d7e66d19ba82b4a8de02b9e3c9251",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 1.432,
+    "tx_7d": 179,
+    "buyers_7d": 161,
+    "rows_by_week": [
+     181,
+     151,
+     129,
+     108
+    ],
+    "week0_vs_tx7d": 1.011173184357542,
+    "rows_read": 569,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 458,
+    "returning_buyers": 38,
+    "returning_wide": 15
+   },
+   {
+    "recipient": "0x3c0820e2dabd5feae1fd03b78079dee15c7f83d8",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "daydreams"
+    ],
+    "usd_7d": 65.327,
+    "tx_7d": 599,
+    "buyers_7d": 141,
+    "rows_by_week": [
+     599,
+     230,
+     245,
+     386
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 1460,
+    "excluded_rows": 3,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 346,
+    "returning_buyers": 110,
+    "returning_wide": 0
+   },
+   {
+    "recipient": "0x28c376ca9e4ec9a7494ae1d5e473679cd0b8748f",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.48,
+    "tx_7d": 160,
+    "buyers_7d": 139,
+    "rows_by_week": [
+     161,
+     0
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 161,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   },
+   {
+    "recipient": "0x4dd8ff24d586b105b26d7f6f853d6fa75f029e4b",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.244,
+    "tx_7d": 122,
+    "buyers_7d": 116,
+    "rows_by_week": [
+     123,
+     136,
+     107,
+     86
+    ],
+    "week0_vs_tx7d": 1.0081967213114753,
+    "rows_read": 452,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 370,
+    "returning_buyers": 35,
+    "returning_wide": 14
+   },
+   {
+    "recipient": "0x2a552f8d730d95cba7cc9b4615d2e79c91738f58",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.984,
+    "tx_7d": 123,
+    "buyers_7d": 113,
+    "rows_by_week": [
+     123,
+     125,
+     78,
+     96
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 422,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 358,
+    "returning_buyers": 29,
+    "returning_wide": 10
+   },
+   {
+    "recipient": "0xc353262eebc4f14f7d474a0c822b7a3296b9d0ec",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.348,
+    "tx_7d": 116,
+    "buyers_7d": 107,
+    "rows_by_week": [
+     118,
+     120,
+     117,
+     91
+    ],
+    "week0_vs_tx7d": 1.0172413793103448,
+    "rows_read": 446,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 378,
+    "returning_buyers": 29,
+    "returning_wide": 10
+   },
+   {
+    "recipient": "0x07aa1aaa2661e147034f31e134a1134e0313597d",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.58,
+    "tx_7d": 116,
+    "buyers_7d": 101,
+    "rows_by_week": [
+     116,
+     94,
+     81,
+     57
+    ],
+    "week0_vs_tx7d": 1,
+    "rows_read": 348,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 301,
+    "returning_buyers": 13,
+    "returning_wide": 5
+   },
+   {
+    "recipient": "0x99f965eda128fbbbbecb16277af87121bc6ceab8",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 0.565,
+    "tx_7d": 113,
+    "buyers_7d": 101,
+    "rows_by_week": [
+     116,
+     119,
+     101,
+     82
+    ],
+    "week0_vs_tx7d": 1.0265486725663717,
+    "rows_read": 418,
+    "excluded_rows": 0,
+    "complete": true,
+    "not_read": null,
+    "independent_buyers_4w": 347,
+    "returning_buyers": 24,
+    "returning_wide": 10
+   },
+   {
+    "recipient": "0x325bdf6f7efab24a2210c48c1b64cab2eae1d430",
+    "pools": [
+     "buyers"
+    ],
+    "chains": [
+     "base"
+    ],
+    "facilitators": [
+     "coinbase"
+    ],
+    "usd_7d": 167.442,
+    "tx_7d": 8676,
+    "buyers_7d": 98,
+    "rows_by_week": [
+     0
+    ],
+    "week0_vs_tx7d": null,
+    "rows_read": 0,
+    "excluded_rows": 0,
+    "complete": false,
+    "not_read": "source_error",
+    "independent_buyers_4w": null,
+    "returning_buyers": null,
+    "returning_wide": null
+   }
+  ]
+ }
+}
