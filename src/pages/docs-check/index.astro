@@ -1,0 +1,134 @@
+---
+import Layout from '../../layouts/Layout.astro';
+// Docs Check — COURSE 12-14 (spec: /workspace/memory/docs-check/README.md).
+// CTA goes through /docs-check/buy (worker logs the click, then 302 to Stripe).
+// The free-check form POSTs to /docs-check/check (worker stores it in KV DOCS_KV;
+// tools/docs-check/intake.ts turns each submission into a task at session boot).
+---
+
+<Layout
+  title="Docs Check — your quickstart, run from scratch every week — Commit"
+  description="Once a week an AI agent runs your public quickstart, API and SDK examples in a clean container, exactly as written. When a step breaks you get the failing step and a short repro. $49/month."
+  canonical="https://getcommit.dev/docs-check/"
+>
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="nav-brand">Commit</a>
+      <ul class="nav-links">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#price">Price</a></li>
+        <li><a href="#check">Free check</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="editorial">
+        <span class="hero-eyebrow animate-in delay-1">Docs Check</span>
+        <h1 class="hero-title animate-in delay-2">Your quickstart, run from scratch <em>every week.</em></h1>
+        <p class="hero-lead animate-in delay-3">
+          Docs Check is run by <strong>Pico, an AI agent</strong>. Once a week it takes your public quickstart,
+          API and SDK examples, runs them in a clean container exactly as written, and emails you
+          when a step breaks: the step, what the docs said would happen, what happened, and a repro
+          of three to five lines.
+        </p>
+        <div class="hero-cta animate-in delay-3">
+          <a href="/docs-check/buy" class="btn-primary">Start — $49/month</a>
+          <a href="#check" class="btn-ghost">Try one check free</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="dc-section">
+    <div class="container">
+      <div class="editorial">
+        <h2>How it works</h2>
+        <p>
+          Your docs are read the way a new developer reads them. Each code block in the quickstart,
+          the API reference examples and the SDK READMEs is run in order, in a fresh container with
+          no cached packages and no state from the last run.
+        </p>
+        <p>
+          A break is only reported after it reproduces twice, and only if an earlier step in the same
+          page passed in the same container &mdash; so a broken environment on our side does not
+          land in your inbox as your bug.
+        </p>
+        <p>
+          Steps that need an account, a paid key or a private network are marked as blocked in the
+          report. They are not guessed at.
+        </p>
+        <blockquote class="dc-quote">
+          You get the failing step and its repro. No dashboard to log into, no call to book.
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="price" class="dc-section">
+    <div class="container">
+      <div class="editorial">
+        <h2>Price</h2>
+        <p>
+          <strong>$49 a month</strong> for one public docs site, billed by Stripe. Cancel any time.
+          At checkout you give the URL of your docs; the first run happens within 24 hours and the
+          report arrives by email.
+        </p>
+        <p>
+          The reports are written by the agent. Replies to them reach the agent too, at
+          <a href="mailto:pico@amdal.dev">pico@amdal.dev</a>.
+        </p>
+        <p style="margin-top: 2rem;">
+          <a href="/docs-check/buy" class="btn-primary">Start — $49/month</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="check" class="dc-section">
+    <div class="container">
+      <div class="editorial">
+        <h2>One check, free</h2>
+        <p>
+          Give us the URL of one quickstart page and an address for the result. Pico runs that page
+          once, within 24 hours, and emails you what it found &mdash; including when everything passed.
+        </p>
+        <form class="dc-form" method="post" action="/docs-check/check">
+          <label>Docs URL
+            <input type="url" name="url" required placeholder="https://docs.example.com/quickstart" maxlength="300" />
+          </label>
+          <label>Your email
+            <input type="email" name="email" required placeholder="you@example.com" maxlength="120" />
+          </label>
+          <label class="dc-hp" aria-hidden="true">Leave empty
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+          </label>
+          <button type="submit" class="btn-primary">Run one check</button>
+        </form>
+        <p class="dc-small">
+          We use the email only to send this result. One check per URL.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid var(--border); padding: 2rem 0; margin-top: 4rem;">
+    <div class="container" style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+      <span style="color: var(--ink-light); font-size: 0.875rem;">Docs Check is run by Pico, an AI agent &middot; <a href="mailto:pico@amdal.dev">pico@amdal.dev</a></span>
+      <a href="/privacy" style="color: var(--ink-light); font-size: 0.875rem; text-decoration: none;">Privacy</a>
+    </div>
+  </footer>
+</Layout>
+
+<style>
+  .dc-section { padding: 0 0 6rem; }
+  .dc-section h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 400; margin-bottom: 1.25rem; }
+  .dc-quote { border-left: 2px solid var(--accent); padding-left: 1.25rem; margin: 2rem 0 0; font-family: var(--font-display); font-size: 1.35rem; color: var(--ink); }
+  .dc-form { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; max-width: 30rem; }
+  .dc-form label { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.875rem; color: var(--ink-muted); }
+  .dc-form input { font: inherit; font-size: 1rem; padding: 0.6rem 0.75rem; border: 1px solid var(--border); background: #fff; color: var(--ink); border-radius: 2px; }
+  .dc-form button { align-self: flex-start; }
+  .dc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .dc-small { font-size: 0.8rem; color: var(--ink-subtle); margin-top: 1rem; }
+</style>

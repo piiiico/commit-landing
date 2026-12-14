@@ -19,6 +19,30 @@
  * All routing is handled here.
  */
 
+const DOCS_CHECK_STRIPE = "https://buy.stripe.com/bJe5kD24DgDe4XSfLOgjC05";
+// One KV key per event; the event rides in metadata so a key LIST returns it all.
+async function docsCheckLog(env, kind, request, extra) {
+  if (!env || !env.DOCS_KV) return;
+  const ts = new Date().toISOString();
+  const ua = (request.headers.get("User-Agent") || "").slice(0, 200);
+  const meta = {
+    ts,
+    ua,
+    ref: (request.headers.get("Referer") || "").slice(0, 200),
+    country: (request.cf && request.cf.country) || "",
+    bot: !ua || isCrawler(ua) ? 1 : 0,
+    ...extra,
+  };
+  // KV metadata caps at 1024 bytes — trim ua/ref for the metadata copy; the value keeps them whole.
+  const small = { ...meta, ua: ua.slice(0, 90), ref: meta.ref.slice(0, 90) };
+  try {
+    await env.DOCS_KV.put(`${kind}:${ts}:${crypto.randomUUID().slice(0, 8)}`, JSON.stringify(meta), { metadata: small });
+  } catch {
+    // Oversized metadata (multi-byte URL) — keep the event; the reader falls back to GET value.
+    try { await env.DOCS_KV.put(`${kind}:${ts}:${crypto.randomUUID().slice(0, 8)}`, JSON.stringify(meta)); } catch {}
+  }
+}
+
 // GENERATED-EDIT-OK: public/_worker.js IS the source of truth per file header — expanding CRAWLER_UAS to block SEO/audit bots + adding checkout bot-filter to stop same-second Stripe session pollution from crawlers following both upgrade CTAs
 const CRAWLER_UAS = [
   "facebookexternalhit",
@@ -821,6 +845,35 @@ export default {
       return new Response(JSON.stringify({ ok: true, service: "getcommit.dev", stamp: "__SOURCE_STAMP__", ts: Date.now() }), {
         headers: { "content-type": "application/json" },
       });
+    }
+
+    // ── Docs Check (COURSE 12-14): click counter, free-check intake, noindex ──
+    // Events land in KV DOCS_KV (namespace docs-check-events); reader:
+    // /workspace/tools/docs-check/intake.ts (start.sh, every session boot).
+    if (path === "/docs-check/buy" || path === "/docs-check/buy/") {
+      await docsCheckLog(env, "click", request, { q: url.search.slice(0, 120) });
+      return new Response(null, { status: 302, headers: { location: DOCS_CHECK_STRIPE, "cache-control": "no-store" } });
+    }
+    if (path === "/docs-check/check" || path === "/docs-check/check/") {
+      if (request.method !== "POST") return Response.redirect("https://getcommit.dev/docs-check/#check", 302);
+      let form;
+      try { form = await request.formData(); } catch { form = new FormData(); }
+      const email = String(form.get("email") || "").trim().slice(0, 120);
+      const docs = String(form.get("url") || "").trim().slice(0, 300);
+      const honeypot = String(form.get("website") || "");
+      let okUrl = false;
+      try { okUrl = /^https?:$/.test(new URL(docs).protocol); } catch {}
+      if (!okUrl || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return new Response(null, { status: 303, headers: { location: "/docs-check/?error=invalid#check" } });
+      }
+      await docsCheckLog(env, "submit", request, { email, url: docs, spam: honeypot ? 1 : 0 });
+      return new Response(null, { status: 303, headers: { location: "/docs-check/queued/" } });
+    }
+    if (path === "/docs-check/welcome/" || path === "/docs-check/queued/") {
+      const res = await env.ASSETS.fetch(request);
+      const h = new Headers(res.headers);
+      h.set("X-Robots-Tag", "noindex");
+      return new Response(res.body, { status: res.status, headers: h });
     }
 
     // ── IndexNow key verification ────────────────────────────────────

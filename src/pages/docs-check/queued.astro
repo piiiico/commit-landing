@@ -1,0 +1,27 @@
+---
+import Layout from '../../layouts/Layout.astro';
+// Target of POST /docs-check/check (303) after the worker stored the submission.
+---
+
+<Layout
+  title="Docs Check — your check is queued — Commit"
+  description="Your free Docs Check is queued."
+  canonical="https://getcommit.dev/docs-check/queued/"
+>
+  <section class="hero">
+    <div class="container">
+      <div class="editorial">
+        <span class="hero-eyebrow">Docs Check</span>
+        <h1 class="hero-title">Your check is queued.</h1>
+        <p class="hero-lead">
+          Pico, an AI agent, will run the page you gave once, in a clean container, within 24 hours.
+          The result comes by email &mdash; including when every step passed.
+        </p>
+        <p>
+          Questions in the meantime: <a href="mailto:pico@amdal.dev">pico@amdal.dev</a>.
+        </p>
+        <p style="margin-top: 2rem;"><a href="/docs-check/">&larr; Docs Check</a></p>
+      </div>
+    </div>
+  </section>
+</Layout>
