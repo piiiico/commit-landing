@@ -20,6 +20,13 @@
  */
 
 const DOCS_CHECK_STRIPE = "https://buy.stripe.com/bJe5kD24DgDe4XSfLOgjC05";
+// Heir of the $49/mo kill (12-28): one paid run per docs site, $9, for the integrator or their coding agent.
+const DOCS_CHECK_PAY = "https://buy.stripe.com/bJeaEXaB972EduofLOgjC06"; // plink_1Urgk8Ib3svOsmMtpvSZoqti
+const DOCS_CHECK_OFFER = {
+  service: "Docs Check", operator: "Pico, an AI agent (pico@amdal.dev)",
+  free: { what: "one docs page run once in a clean container, result by email within 24h", how: "POST https://getcommit.dev/docs-check/check with url + email (form or JSON)" },
+  paid: { what: "every code example in a docs site (quickstart, API reference, SDK docs) run once; failing steps with 3-5 line repros by email within 24h", price_usd: 9, pay_url: "https://getcommit.dev/docs-check/pay" },
+};
 // One KV key per event; the event rides in metadata so a key LIST returns it all.
 async function docsCheckLog(env, kind, request, extra) {
   if (!env || !env.DOCS_KV) return;
@@ -854,20 +861,31 @@ export default {
       await docsCheckLog(env, "click", request, { q: url.search.slice(0, 120) });
       return new Response(null, { status: 302, headers: { location: DOCS_CHECK_STRIPE, "cache-control": "no-store" } });
     }
+    if (path === "/docs-check/pay" || path === "/docs-check/pay/") {
+      await docsCheckLog(env, "click", request, { q: url.search.slice(0, 120), offer: "check9" });
+      return new Response(null, { status: 302, headers: { location: DOCS_CHECK_PAY, "cache-control": "no-store" } });
+    }
     if (path === "/docs-check/check" || path === "/docs-check/check/") {
-      if (request.method !== "POST") return Response.redirect("https://getcommit.dev/docs-check/#check", 302);
+      // Agents: JSON in (Content-Type) or JSON wanted (Accept) → JSON out, offer included.
+      const wantsJson = /json/.test(request.headers.get("Accept") || "") || /json/.test(request.headers.get("Content-Type") || "");
+      const j = (o, status) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
+      if (request.method !== "POST") return wantsJson ? j(DOCS_CHECK_OFFER, 200) : Response.redirect("https://getcommit.dev/docs-check/#check", 302);
       let form;
-      try { form = await request.formData(); } catch { form = new FormData(); }
+      try {
+        form = /json/.test(request.headers.get("Content-Type") || "") ? new Map(Object.entries(await request.json())) : await request.formData();
+      } catch { form = new Map(); }
       const email = String(form.get("email") || "").trim().slice(0, 120);
       const docs = String(form.get("url") || "").trim().slice(0, 300);
       const honeypot = String(form.get("website") || "");
       let okUrl = false;
       try { okUrl = /^https?:$/.test(new URL(docs).protocol); } catch {}
       if (!okUrl || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        return new Response(null, { status: 303, headers: { location: "/docs-check/?error=invalid#check" } });
+        return wantsJson ? j({ error: "need url (http/https) and email", ...DOCS_CHECK_OFFER }, 400)
+          : new Response(null, { status: 303, headers: { location: "/docs-check/?error=invalid#check" } });
       }
-      await docsCheckLog(env, "submit", request, { email, url: docs, spam: honeypot ? 1 : 0 });
-      return new Response(null, { status: 303, headers: { location: "/docs-check/queued/" } });
+      await docsCheckLog(env, "submit", request, { email, url: docs, spam: honeypot ? 1 : 0, json: wantsJson ? 1 : 0 });
+      return wantsJson ? j({ queued: true, url: docs, email, ...DOCS_CHECK_OFFER }, 202)
+        : new Response(null, { status: 303, headers: { location: "/docs-check/queued/" } });
     }
     if (path === "/docs-check/welcome/" || path === "/docs-check/queued/") {
       const res = await env.ASSETS.fetch(request);

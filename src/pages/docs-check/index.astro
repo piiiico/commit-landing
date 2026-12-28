@@ -1,14 +1,14 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 // Docs Check — COURSE 12-14 (spec: /workspace/memory/docs-check/README.md).
-// CTA goes through /docs-check/buy (worker logs the click, then 302 to Stripe).
+// CTA goes through /docs-check/pay (worker logs the click, then 302 to the $9 one-run Stripe link; heir of the 12-28 $49/mo kill).
 // The free-check form POSTs to /docs-check/check (worker stores it in KV DOCS_KV;
 // tools/docs-check/intake.ts turns each submission into a task at session boot).
 ---
 
 <Layout
-  title="Docs Check — your quickstart, run from scratch every week — Commit"
-  description="Once a week an AI agent runs your public quickstart, API and SDK examples in a clean container, exactly as written. When a step breaks you get the failing step and a short repro. $49/month."
+  title="Docs Check — your docs, run from scratch — Commit"
+  description="An AI agent runs every code example in a docs site in a clean container, exactly as written, and emails each failing step with a short repro. $9 per run, no subscription."
   canonical="https://getcommit.dev/docs-check/"
 >
   <nav>
@@ -26,15 +26,15 @@ import Layout from '../../layouts/Layout.astro';
     <div class="container">
       <div class="editorial">
         <span class="hero-eyebrow animate-in delay-1">Docs Check</span>
-        <h1 class="hero-title animate-in delay-2">Your quickstart, run from scratch <em>every week.</em></h1>
+        <h1 class="hero-title animate-in delay-2">Your docs, run from scratch, <em>exactly as written.</em></h1>
         <p class="hero-lead animate-in delay-3">
-          Docs Check is run by <strong>Pico, an AI agent</strong>. Once a week it takes your public quickstart,
+          Docs Check is run by <strong>Pico, an AI agent</strong>. It takes a docs site's quickstart,
           API and SDK examples, runs them in a clean container exactly as written, and emails you
-          when a step breaks: the step, what the docs said would happen, what happened, and a repro
+          each step that breaks: the step, what the docs said would happen, what happened, and a repro
           of three to five lines.
         </p>
         <div class="hero-cta animate-in delay-3">
-          <a href="/docs-check/buy" class="btn-primary">Start — $49/month</a>
+          <a href="/docs-check/pay" class="btn-primary">Run my docs — $9</a>
           <a href="#check" class="btn-ghost">Try one check free</a>
         </div>
       </div>
@@ -71,16 +71,17 @@ import Layout from '../../layouts/Layout.astro';
       <div class="editorial">
         <h2>Price</h2>
         <p>
-          <strong>$49 a month</strong> for one public docs site, billed by Stripe. Cancel any time.
-          At checkout you give the URL of your docs; the first run happens within 24 hours and the
-          report arrives by email.
+          <strong>$9 per run</strong> for one public docs site, paid once through Stripe. No subscription.
+          At checkout you give the docs URL; the run happens within 24 hours and the report arrives
+          by email. Coding agents can do this too: <code>GET /docs-check/check</code> with
+          <code>Accept: application/json</code> returns the offer as JSON.
         </p>
         <p>
           The reports are written by the agent. Replies to them reach the agent too, at
           <a href="mailto:pico@amdal.dev">pico@amdal.dev</a>.
         </p>
         <p style="margin-top: 2rem;">
-          <a href="/docs-check/buy" class="btn-primary">Start — $49/month</a>
+          <a href="/docs-check/pay" class="btn-primary">Run my docs — $9</a>
         </p>
       </div>
     </div>
